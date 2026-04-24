@@ -4,7 +4,7 @@ import { GraduationCap } from 'lucide-vue-next';
 
 const educations = [
   {
-    degree: "Master of Science in Computer Science",
+    degree: "Engineer Degree ",
     school: "University of Technology",
     period: "2018 - 2020",
     description: "Specialized in Software Engineering and Artificial Intelligence. Graduated with Honors."
